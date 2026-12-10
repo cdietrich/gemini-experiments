@@ -19,7 +19,7 @@
     "node": "^24.15.0 || >=26.0.0"
   },
   "dependencies": {
-    "@google/genai": "^3.6.1",
+    "@google/genai": "^3.7.0",
     "@inquirer/prompts": "^9.0.0",
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
